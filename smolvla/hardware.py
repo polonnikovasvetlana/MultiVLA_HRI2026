@@ -5,7 +5,7 @@ import subprocess
 import time
 
 FOLLOWER_PORT = "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5970072412-if00"
-LEADER_PORT = "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5970073650-if00"
+LEADER_PORT = "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5B79029432-if00"
 JOINT_IDS = dict(shoulder_pan=1, shoulder_lift=2, elbow_flex=3, wrist_flex=4,
                  wrist_roll=5, gripper=6, elbow_rotate=7)
 CALIBRATION_ROOT = Path.home() / ".cache/huggingface/lerobot/calibration"
